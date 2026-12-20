@@ -1,2 +1,2 @@
 This is my release 2 file
-m2
+modifieq2
